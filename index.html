@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atividade de Python Básico – Mercadinho Bom Preço</title>
+  <meta name="description" content="Quiz de 20 questões de Python básico no Mercadinho Bom Preço. Responda, corrija e veja sua porcentagem de acertos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="topo__conteudo">
+      <p class="selo">Mercadinho Bom Preço</p>
+      <h1>Atividade de Python Básico</h1>
+      <p class="topo__sub">20 questões de múltipla escolha</p>
+    </div>
+  </header>
+
+  <div class="progresso" id="progresso" role="status" aria-live="polite">
+    <div class="progresso__texto"><span id="contador">0</span> de 20 respondidas</div>
+    <div class="progresso__barra"><div class="progresso__preenchido" id="preenchido"></div></div>
+  </div>
+
+  <main class="pagina">
+    <section class="situacao">
+      <p><strong>Situação:</strong> você é estagiário de TI do Mercadinho Bom Preço. O dono, Seu Carlos, quer automatizar o caixa, o estoque e o cadastro de clientes com programas em Python.</p>
+      <p><strong>Sua missão:</strong> ler cada trecho de código e descobrir o que ele mostra na tela. Marque uma alternativa por questão e clique em <em>Corrigir</em> ao final. Você verá sua nota e a explicação de cada resposta.</p>
+    </section>
+
+    <form id="quiz" novalidate>
+      <div id="questoes"></div>
+
+      <p class="aviso" id="aviso" role="alert" hidden></p>
+
+      <div class="acoes">
+        <button type="submit" class="btn btn--principal" id="btnCorrigir">Corrigir</button>
+        <button type="button" class="btn btn--secundario" id="btnRefazer">Refazer</button>
+      </div>
+    </form>
+
+    <section class="resultado" id="resultado" hidden aria-live="polite"></section>
+  </main>
+
+  <footer class="rodape">
+    <p>Mercadinho Bom Preço · Atividade de Python Básico</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
